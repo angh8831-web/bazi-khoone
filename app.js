@@ -1,5 +1,5 @@
 const $=s=>document.querySelector(s), modal=$('#gameModal'),area=$('#gameArea'),title=$('#modalTitle');let stopGame=null;
-const unlockCode='BAZI-KHOONE-ALL';
+const unlockCode='BAZI-KHOONE-ALL'; 
 // Keep records from version 1.1.0 when upgrading.
 if(localStorage.getItem('best-snake')===null&&localStorage.getItem('snake-best')!==null)localStorage.setItem('best-snake',localStorage.getItem('snake-best'));
 if(localStorage.getItem('best-2048')===null&&localStorage.getItem('2048-best')!==null)localStorage.setItem('best-2048',localStorage.getItem('2048-best'));
