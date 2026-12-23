@@ -1,0 +1,12 @@
+{
+  "name": "بازی‌خونه",
+  "short_name": "بازی‌خونه",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f3ec",
+  "theme_color": "#f6efe6",
+  "lang": "fa",
+  "dir": "rtl",
+  "icons": [],
+  "version": "1.1.0"
+}
